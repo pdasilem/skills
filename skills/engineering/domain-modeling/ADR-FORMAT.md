@@ -4,6 +4,8 @@ ADRs live in `docs/adr/` and use sequential numbering: `0001-slug.md`, `0002-slu
 
 Create the `docs/adr/` directory lazily: only when the first ADR is needed.
 
+When the project's agent file (CLAUDE.md or AGENTS.md) says in its Agent skills block that the issue tracker or the domain docs are in an Atlas vault, an ADR is a note in the folder `docs/adr`, created from the `Note` template, titled `NNNN-slug` (e.g. `0001-event-sourced-orders`), with the template below as its body.
+
 ## Template
 
 ```md
@@ -23,11 +25,11 @@ Only include these when they add genuine value. Most ADRs won't need them.
 
 ## When a decision changes
 
-The code says _what_ the app does, and stays the source of truth for it. An ADR adds _why_. When the code moves on from an ADR, write a new ADR for the new decision, list the old approach in its Considered Options ("we did this, and dropped it, because..."), and delete the old ADR. Git keeps it. Also delete any ADR that fails the bar below.
+The code says _what_ the app does, and stays the source of truth for it. An ADR adds _why_. When the code moves on from an ADR, write a new ADR for the new decision, list the old approach in its Considered Options ("we did this, and dropped it, because..."), and delete the old ADR. Git keeps it. Also delete any ADR that fails the bar below. In an Atlas vault, delete the note with the Atlas `delete_note` tool; the vault's history keeps it.
 
 ## Numbering
 
-Scan `docs/adr/` for the highest existing number and increment by one.
+Scan `docs/adr/` for the highest existing number and increment by one. In an Atlas vault: `list_notes` with `folder: "docs/adr"` and take the highest `NNNN` among the titles.
 
 ## When to offer an ADR
 

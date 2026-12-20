@@ -34,6 +34,8 @@ _Avoid_: Client, buyer, account
 
 **Single context (most repos):** One `GLOSSARY.md` at the repo root.
 
+**Atlas vault:** when the project's agent file (CLAUDE.md or AGENTS.md) says in its Agent skills block that the issue tracker or the domain docs are in an Atlas vault, the glossary is one `GLOSSARY` note in the vault root, created from the `Note` template, with the structure above as its body. One vault is one project: there is no multi-context layout and no `GLOSSARY-MAP`.
+
 **Multiple contexts:** A `GLOSSARY-MAP.md` at the repo root lists the contexts, where they live, and how they relate to each other:
 
 ```md

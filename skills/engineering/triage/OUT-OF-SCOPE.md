@@ -16,6 +16,8 @@ The `.out-of-scope/` directory in a repo stores persistent records of rejected f
 
 One file per **concept**, not per issue. Multiple issues requesting the same thing are grouped under one file.
 
+With the Atlas tracker the knowledge base is the vault folder `out-of-scope`: each concept is a note titled with the concept slug (e.g. `dark-mode`), created from the `Note` template with the file format below as its body. Read them with `list_notes` and `read_note` (`folder: "out-of-scope"`), and delete one with `delete_note`. Everything below that says `.out-of-scope/` means this folder.
+
 ## File format
 
 The file should be written in a relaxed, readable style, more like a short design document than a database entry. Use paragraphs, code samples, and examples to make the reasoning clear and useful to someone encountering it for the first time.

@@ -9,6 +9,8 @@ metadata:
     url: "https://github.com/humanlayer/skills/blob/main/plugins/show-me/skills/show-me/SKILL.md"
 ---
 
+When the project's agent file (`CLAUDE.md` or `AGENTS.md`) has a `### Git workflow` block, its PR or MR title and body format override this template.
+
 Use this template for writing the PR body:
 
 ```markdown
@@ -34,7 +36,7 @@ Use this template for writing the PR body:
 
 ## Sections
 
-Skip all preambles and keep prose brief. Use the user's domain language from `GLOSSARY.md`.
+Skip all preambles and keep prose brief. Use the user's domain language from `GLOSSARY.md` (in an Atlas vault: the `GLOSSARY` note).
 
 ### Summary
 
@@ -73,9 +75,9 @@ submitForm
 
 ```text
 src/
-├── commands/       # parses user actions
-├── sessions/       # owns session state
-└── transport/      # sends API requests
+├── commands/
+├── sessions/
+└── transport/
 ```
 
 - Show component interaction, control flow, or data flow with Mermaid:
@@ -108,7 +110,7 @@ For a file-layout change:
 ```diff
  src/
  ├── commands/
-+│   └── show-me.ts       # expands the slash command
++│   └── show-me.ts
  ├── sessions/
 -└── transport.ts
 +└── transport/

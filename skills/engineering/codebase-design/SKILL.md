@@ -68,25 +68,29 @@ When designing an interface, ask:
 
 Good interfaces make testing natural:
 
-1. **Accept dependencies, don't create them.**
+1. **Accept dependencies, don't create them.** Testable:
 
    ```typescript
-   // Testable
    function processOrder(order, paymentGateway) {}
+   ```
 
-   // Hard to test
+   Hard to test:
+
+   ```typescript
    function processOrder(order) {
      const gateway = new StripeGateway();
    }
    ```
 
-2. **Return results, don't produce side effects.**
+2. **Return results, don't produce side effects.** Testable:
 
    ```typescript
-   // Testable
    function calculateDiscount(cart): Discount {}
+   ```
 
-   // Hard to test
+   Hard to test:
+
+   ```typescript
    function applyDiscount(cart): void {
      cart.total -= discount;
    }

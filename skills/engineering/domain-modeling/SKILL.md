@@ -39,6 +39,8 @@ If a `GLOSSARY-MAP.md` exists at the root, the repo has multiple contexts. The m
 
 Create files lazily: only when you have something to write. If no `GLOSSARY.md` exists, create one when the first term is resolved. If no `docs/adr/` exists, create it when the first ADR is needed.
 
+When the project's agent file (CLAUDE.md or AGENTS.md) says in its Agent skills block that the issue tracker or the domain docs are in an Atlas vault, the layout is different: the glossary is the `GLOSSARY` note in the vault root (one per project, no `GLOSSARY-MAP`), and ADRs are notes in the vault folder `docs/adr`. Read and write them only through the Atlas MCP tools, and create new notes only from the vault's `Note` template. Wherever this skill says `GLOSSARY.md` or `docs/adr/`, it means these notes.
+
 ## During the session
 
 ### Challenge against the glossary

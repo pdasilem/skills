@@ -16,7 +16,9 @@ The issue tracker and triage label vocabulary should have been provided to you. 
 
 Check with the user that these seams match their expectations.
 
-3. Write the spec using the template below, then publish it to the project issue tracker. Apply the `ready-for-agent` triage label - no need for additional triage.
+3. If the project's `CLAUDE.md` or `AGENTS.md` has a `### Architecture diagrams` section, call the Skill tool with "architecture-plan" and run Design for every decision of the spec the plan does not show yet.
+
+4. Write the spec using the template below, then publish it to the project issue tracker. Apply the `ready-for-agent` triage label - no need for additional triage.
 
 <spec-template>
 
@@ -51,6 +53,7 @@ A list of implementation decisions that were made. This can include:
 - Schema changes
 - API contracts
 - Specific interactions
+- Plan diagram: the element, link and flow ids the spec adds, changes or removes (only with a `### Architecture diagrams` section in `CLAUDE.md` or `AGENTS.md`)
 
 Do NOT include specific file paths or code snippets. They may end up being outdated very quickly.
 
